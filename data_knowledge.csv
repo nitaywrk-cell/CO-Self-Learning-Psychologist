@@ -1,0 +1,8 @@
+id,category,question,answer,confidence,uses,success,fail
+1,greeting,hello,hello back,90,0,0,0
+2,greeting,hi,hi there,85,0,0,0
+3,math,what is 2+2,4,95,0,0,0
+4,math,what is 5+5,10,95,0,0,0
+5,identity,what are you,local batch learning demo,80,0,0,0
+6,system,where is your memory,in local csv and ini files,75,0,0,0
+7,learning,how do you learn,by saving user corrections into files,70,0,0,0
